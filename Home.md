@@ -15,4 +15,5 @@ Known Issues:
 
 Use [nvm](https://github.com/creationix/nvm) to manage node versions
 
-- `nvm install v0.10.30`
+- `brew install nvm` now update `~/.bash_profile` as instructed
+- `nvm install v0.10.30` Install proper version of node

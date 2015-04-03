@@ -6,6 +6,7 @@ Notes about protractor / angular testing.
 
 - `webdriver-manager update` Install webdriver jar
 - `protractor --elementExplorer` Start protractor repl
+- `.exit` Exit REPL session
 
 Known Issues:
 

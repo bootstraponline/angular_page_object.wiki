@@ -1,9 +1,8 @@
-Welcome to the angular_page_object wiki!
-
+Notes about protractor / angular testing.
 
 --
 
-Element Explorer
+[Protractor's Element Explorer](https://github.com/angular/protractor/blob/master/docs/debugging.md)
 
 - `webdriver-manager update` Install webdriver jar
 - `protractor --elementExplorer` Start protractor repl
